@@ -1,1 +1,1 @@
-Welcome to the Project2-Proposal wiki!
+Welcome to the CS651-Project2 wiki!
