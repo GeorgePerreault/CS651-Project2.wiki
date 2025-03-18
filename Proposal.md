@@ -1,4 +1,4 @@
-# Proposal
+# Summary
 Our web application allows users to submit photos/images of their artwork and it would provide insights based on the image, such as themes, colors, or emotions, as well as generate stories and images based on the submitted images and derived details.
 
 The idea being that an artist who is struggling with a block or indecision in their creative process can submit a piece of their art to the web application. 
