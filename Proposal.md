@@ -25,7 +25,7 @@ Now that we have divided the story into sections, we will generate an image for 
 here is the screenshot
 ![image](https://github.com/user-attachments/assets/9be278ec-8ece-42e0-9199-28136a2baf92)
 
-The idea is to pass the story sections to the gemini api and create a slideshow of images with AI lifelike voice narratiing the story while also displaying the images. 
+The idea is to pass the story sections to the Gemini API to generate a slideshow of images, with an AI lifelike voice narrating the story while displaying the images.
 
 here is the mockup for the slideshow
 
