@@ -11,3 +11,17 @@
 ![image](https://github.com/user-attachments/assets/85179378-8710-408a-8eaa-73ab2fd2041c)
 
 # Description of Code
+## projecttwobackend/server
+This handles all the api endpoints, gemini / vision api calls / pintrest oauth / and is responsible for serving the front end web pages
+
+## src/ProductPage
+These are the main react components for displaying the webpage. If it's not immediately obvious from the file name (and even sometimes when it is) each file has a comment on the export default function that describes its use in the project
+
+## src/Pages
+These are also important react components for our project but they are closer to just plain html files that react components as they are mostly static
+
+## src/HomepageComponents
+Unsurprisingly these are components for the homepage of the website
+
+## src/components
+These are all free to use components gotten from [shadcn](https://ui.shadcn.com/)
