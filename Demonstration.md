@@ -9,6 +9,7 @@ When an image is uploaded, the image is given to the Google Vision API which lab
 ![image](https://github.com/user-attachments/assets/e819b07f-8225-4f4b-97e3-c4de59b8d81f)
 
 A demonstration of Pinterest implementation
+The application can access a user's pins from pinterest and use those for analysis and story generation
 
 ![image](https://github.com/user-attachments/assets/82e528a5-0cb3-4a02-88f1-3187a851e202)
 
