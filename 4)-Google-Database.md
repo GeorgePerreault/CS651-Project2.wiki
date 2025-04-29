@@ -2,3 +2,7 @@
 ![image](https://github.com/user-attachments/assets/e3cf8053-597b-4521-8f49-f778d7fd2b6a)
 
 As is shown, the main data is stored in an artworks collection, but the images are instead placed in a storage bucket
+
+## Queries
+
+![image](https://github.com/user-attachments/assets/f855bb83-70c2-4047-86e1-3387a278eb19)
