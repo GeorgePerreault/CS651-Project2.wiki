@@ -4,6 +4,8 @@ John Parker Wilson demonstrating the Web App:
 
 ![image](https://github.com/user-attachments/assets/80b91c0a-7393-4881-9227-9b11fbf30552)
 
+When an image is uploaded, the image is given to the Google Vision API which labels the image and then hands it off to the Gemini API for story generation
+
 ![image](https://github.com/user-attachments/assets/e819b07f-8225-4f4b-97e3-c4de59b8d81f)
 
 A demonstration of Pinterest implementation
