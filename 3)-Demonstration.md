@@ -8,6 +8,8 @@ George demonstrating the web app:
 
 ![image](https://github.com/user-attachments/assets/9613b612-8aae-4be7-8b65-f06e63c8a0fc)
 
+![image](https://github.com/user-attachments/assets/42a02913-3735-4c1f-b3e2-7e9be3e49cfe)
+
 
 When an image is uploaded, the image is given to the Google Vision API which labels the image and then hands it off to the Gemini API for story generation
 
