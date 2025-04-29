@@ -6,3 +6,4 @@ As is shown, the main data is stored in an artworks collection, but the images a
 ## Queries
 
 ![image](https://github.com/user-attachments/assets/f855bb83-70c2-4047-86e1-3387a278eb19)
+![image](https://github.com/user-attachments/assets/6097030c-fd35-4f4a-ad4e-d19cd3572e72)
