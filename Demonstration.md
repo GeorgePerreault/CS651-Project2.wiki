@@ -19,3 +19,15 @@ The Web App's Database using Firebase
 ![image](https://github.com/user-attachments/assets/5bc9650a-514e-4578-99a5-099a4f131a64)
 ![image](https://github.com/user-attachments/assets/85e6d5b0-1553-41f4-a39e-bd388f3165e8)
 ![image](https://github.com/user-attachments/assets/4c539a71-ea42-4858-a9f4-a4d6f8553cb0)
+
+Google Vision Implmenetation
+![image](https://github.com/user-attachments/assets/d3eaeab7-c808-462b-9737-daf9b258a36d)
+Result
+![image](https://github.com/user-attachments/assets/d95749a5-d4a7-4e1c-8426-f3942fea916f)
+
+
+Google Gemini Implementation
+![image](https://github.com/user-attachments/assets/b436c9c4-4d3c-406d-81c2-f6750dd8e9f0)
+Result
+![image](https://github.com/user-attachments/assets/98d154a0-1b42-4bfc-bb12-81bc6c4f7140)
+
