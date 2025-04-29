@@ -9,6 +9,7 @@
 ![image](https://github.com/user-attachments/assets/273c9cce-3f4c-42bd-af22-be605d498aa2)
 ![image](https://github.com/user-attachments/assets/200b070e-e5d3-4ecd-ab81-d841109bd8ca)
 ![image](https://github.com/user-attachments/assets/85179378-8710-408a-8eaa-73ab2fd2041c)
+<img width="1190" alt="Screenshot 2025-04-29 at 2 32 02 AM" src="https://github.com/user-attachments/assets/7be147db-786b-49d2-af9f-37af00828fff" />
 
 # Description of Code
 ## projecttwobackend/server
