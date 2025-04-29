@@ -1,4 +1,5 @@
 # History of Changes
+(A decent number of early commits were wiped from some struggles with version control)
 
 ![image](https://github.com/user-attachments/assets/dd7933b0-c6ff-448f-8374-89e5ac60526c)
 ![image](https://github.com/user-attachments/assets/b373fb88-4b21-4d94-a770-6482cf7cec14)
