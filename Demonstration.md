@@ -14,3 +14,6 @@ The application can access a user's pins from pinterest and use those for analys
 
 ![image](https://github.com/user-attachments/assets/82e528a5-0cb3-4a02-88f1-3187a851e202)
 
+The Web App's Database
+
+![image](https://github.com/user-attachments/assets/5bc9650a-514e-4578-99a5-099a4f131a64)
